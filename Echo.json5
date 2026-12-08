@@ -167,7 +167,7 @@
     { name: 'ARImpressionsTrackingHomeRailViews', value: true },
     { name: 'AREnableMyCollectionNotesField', value: true },
     { name: 'AREnableSkeletonAnimation', value: true }, // 2024-08-26, removed artsy/eigen#10655
-    { name: 'ARImpressionsTrackingHomeItemViews', value: true },
+    { name: 'ARImpressionsTrackingHomeItemViews', value: true }, // 2026-12-08 removed artsy/eigen#14685
     { name: 'AREnableDoMoreOnArtsyRail', value: false }, // 2024-08-26, removed artsy/eigen#10655
     { name: 'AREnableMeetYourNewAdvisorRail', value: true },
     { name: 'AREnableShowsForYouLocation', value: true },
