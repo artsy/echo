@@ -252,6 +252,7 @@
     { name: 'AREnableHomeViewCityGuidesRail', value: true },
     { name: 'ARDefaultToLastSavedList', value: true },
     { name: 'AREnableArtistStory', value: false },
+    { name: 'AREnableCityGuideShowsSearch', value: true },
   ],
   messages: [
     { name: 'LiveAuctionsCurrentWebSocketVersion', content: '3' },
