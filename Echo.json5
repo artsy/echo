@@ -180,7 +180,7 @@
     { name: 'AREnableFallbackToGeneratedAlertNames', value: true },
     { name: 'ARShowCreateAlertInArtistArtworksListFooter', value: true },
     { name: 'AREnableLatestActivityRail', value: true },
-    { name: 'AREnableAuctionHeaderAlertCTA', value: true },
+    { name: 'AREnableAuctionHeaderAlertCTA', value: true }, // 2026-12-08 removed artsy/eigen#14684
     { name: 'ARShowArtistsAlertsSet', value: true },
     { name: 'AREnableSingleActivityPanelScreen', value: true },
     { name: 'AREnableAlertDetailsInput', value: true },
