@@ -72,7 +72,7 @@
     { name: 'AREnableNewSWALandingPage', value: true },
     { name: 'AREnableSWALandingPageMeetTheSpecialist', value: true },
     { name: 'AREnableSWALandingPageTestimonials', value: false },
-    { name: 'AREnableNewAuctionsRailCard', value: true },
+    { name: 'AREnableNewAuctionsRailCard', value: true }, // 2026-12-08 removed artsy/eigen#14686
     { name: 'AREnableStickyTabsLazyLoading', value: true },
     { name: 'AREnableArtworksLists', value: true }, // 2024-08-26, removed artsy/eigen#10655
     { name: 'AREnableLongPressOnArtworkCards', value: false }, // 2025-01-15, removed artsy/eigen#11398
