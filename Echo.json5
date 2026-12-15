@@ -189,7 +189,7 @@
     { name: 'AREnablePartnerOffersNotificationSwitch', value: true }, // 2026-12-15 removed artsy/eigen#14750
     { name: 'AREnableArtistSeriesFilter', value: true },
     { name: 'AREnableNewWorksForYouScreenFeed', value: true },
-    { name: 'AREnablePartnerOffer', value: true },
+    { name: 'AREnablePartnerOffer', value: true }, // 2026-12-15 removed artsy/eigen#14751
     { name: 'AREnableExpiredPartnerOffers', value: true },
     { name: 'AREnableArtistSeriesSuggestions', value: true },
     { name: 'AREnableAlertsFiltersArtistSeriesFiltering', value: true },
