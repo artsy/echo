@@ -4,60 +4,159 @@
   created_at: '2015-07-10T20:59:23.453Z',
   updated_at: '${ECHO_CURRENT_TIME}',
   features: [
-    { name: 'AREnableESOnlySearch', value: true },
     { name: 'ARAllowLinkSocialAccountsOnSignUp', value: true },
-    { name: 'AREnableArticleSlideShow', value: true }, // 2024-10-30 removed artsy/eigen#11037
+    { name: 'ARCustomRecentlySoldOnArtsy', value: true },
+    { name: 'ARDarkModeOnboarding', value: true },
+    { name: 'ARDarkModeSupport', value: true },
+    { name: 'ARDefaultToLastSavedList', value: true },
+    { name: 'AREnableAdditionalSiftAndroidTracking', value: true },
+    { name: 'AREnableAlertBottomSheet', value: true },
+    { name: 'AREnableAlertDetailsInput', value: true },
+    { name: 'AREnableAlertsFilters', value: true },
+    { name: 'AREnableAlertsFiltersArtistSeriesFiltering', value: true },
+    { name: 'AREnableAlertsFiltersSizeFiltering', value: true },
+    { name: 'AREnableAlertsSuggestedFilters', value: true },
+    { name: 'AREnableAndroidImagesGallery', value: true },
+    { name: 'AREnableArtAssistant', value: true },
+    { name: 'AREnableArtAssistantImageSearch', value: true },
+    { name: 'AREnableArtAssistantVoiceInput', value: true },
+    { name: 'AREnableArtistSeriesFilter', value: true },
+    { name: 'AREnableArtistSeriesSuggestions', value: true },
+    { name: 'AREnableArtistStory', value: true },
+    { name: 'AREnableArtsyLens', value: true },
+    { name: 'AREnableArtworkCardContextMenuAndroid', value: true },
+    { name: 'AREnableArtworkCardContextMenuIOS', value: true },
+    { name: 'AREnableArtworkGridSaveIcon', value: true },
+    { name: 'AREnableArtworkListOfferability', value: true },
+    { name: 'AREnableArtworkLists', value: false },
+    { name: 'AREnableArtworkRailRedesignImageAspectRatio', value: true },
+    { name: 'AREnableArtworkSaveIconAnimation', value: true },
     { name: 'AREnableArtworksConnectionForAuction', value: false },
+    { name: 'AREnableArtworksFeedView', value: true },
+    { name: 'AREnableArtworksFromNonArtsyArtists', value: true },
+    { name: 'AREnableAuctionHeaderAlertCTA', value: true },
+    { name: 'AREnableAuctionImprovementsSignals', value: true },
     { name: 'AREnableAuctionResultComparableWorks', value: true },
     { name: 'AREnableAuctionResultsKeywordFilter', value: true },
+    { name: 'AREnableAuctionShareButton', value: true },
+    { name: 'AREnableAuctionsHubOnHomeView', value: false },
+    { name: 'AREnableAvailabilityFilter', value: true },
+    { name: 'AREnableBrowseMoreArtworksCard', value: true },
     { name: 'AREnableBuyNowFlow', value: true },
+    { name: 'AREnableCacheableDirective', value: false },
+    { name: 'AREnableCityGuideArticlesForYou', value: true },
+    { name: 'AREnableCityGuideEditorialContent', value: true },
+    { name: 'AREnableCityGuideItineraries', value: true },
+    { name: 'AREnableCityGuideShowsForYou', value: true },
+    { name: 'AREnableCityGuideShowsSearch', value: true },
+    { name: 'AREnableCollectionsWithoutHeaderImage', value: true },
     { name: 'AREnableCollectorProfile', value: false },
     { name: 'AREnableCompleteProfileMessage', value: true },
+    { name: 'AREnableConversationPartnerOffers', value: true },
+    { name: 'AREnableConversationsRealtime', value: true },
     { name: 'AREnableCreateArtworkAlert', value: true },
     { name: 'AREnableCustomSharesheet', value: true },
     { name: 'AREnabledDiscoverDailyNegativeSignals', value: true },
+    { name: 'AREnableDynamicHomeView', value: true }, // aka Art Advisor Milestone 2
     { name: 'AREnableEditorialNews', value: true },
-    { name: 'AREnableHomeScreenArtworkRecommendations', value: true }, // 2023-01-05 removed artsy/eigen#7926
+    { name: 'AREnableEnrichedMarkdown', value: true },
+    { name: 'AREnableESOnlySearch', value: true },
+    { name: 'AREnableExpandedCityGuide', value: true },
+    { name: 'AREnableExpiredPartnerOffers', value: true },
+    { name: 'AREnableFallbackToGeneratedAlertNames', value: true },
+    { name: 'AREnableFavoritesTab', value: true },
+    { name: 'AREnableFeatureVideoPhase2Type', value: true },
+    { name: 'AREnableFollowShowsAndFairs', value: false },
+    { name: 'AREnableFramedFilter', value: true },
+    { name: 'AREnableGalleriesForYou', value: true },
+    { name: 'AREnableHidingDislikedArtworks', value: true },
+    { name: 'AREnableHomeViewCityGuidesRail', value: true },
     { name: 'AREnableHomeViewExploreBy', value: false },
+    { name: 'AREnableHomeViewQuickLinks', value: true },
     { name: 'AREnableImprovedSearch', value: true },
     { name: 'AREnableImprovedSearchPills', value: false },
+    { name: 'AREnableLargeArtworkRailSaveIcon', value: true },
+    { name: 'AREnableLatestActivityRail', value: true },
     { name: 'AREnableLocalDiscovery', value: true },
+    { name: 'AREnableLongPressContextMenuOnboarding', value: false },
     { name: 'AREnableMakeOfferFlow', value: true },
-    { name: 'AREnableMarketingCollectionsCategories', value: true }, // 2025-03-25 removed artsy/eigen#11769
     { name: 'AREnableMedianPriceChartCareerHighlights', value: true },
+    { name: 'AREnableMeetYourNewAdvisorRail', value: true },
     { name: 'AREnableMoneyFormattingInMyCollectionForm', value: true },
     { name: 'AREnableMyCollectionAndroid', value: true },
+    { name: 'AREnableMyCollectionComparableWorks', value: true },
+    { name: 'AREnableMyCollectionHFOnboarding', value: true },
     { name: 'AREnableMyCollectionInsights', value: true },
+    { name: 'AREnableMyCollectionInsightsMedianPrice', value: true },
     { name: 'AREnableMyCollectionInsightsPhase1Part1', value: true },
     { name: 'AREnableMyCollectionInsightsPhase1Part2', value: true },
+    { name: 'AREnableMyCollectionInsightsPhase1Part3', value: true },
+    { name: 'AREnableMyCollectionInsightsPhase1Part4', value: true },
+    { name: 'AREnableMyCollectionInterestedInSellingTooltip', value: true },
     { name: 'AREnableMyCollectionIOS', value: true },
+    { name: 'AREnableMyCollectionNotesField', value: true },
     { name: 'AREnableMyCollectionOrderImport', value: true },
+    { name: 'AREnableMyCollectionSearchBar', value: true },
+    { name: 'AREnableNewActivityPanelManagement', value: true },
+    { name: 'AREnableNewCollectionsRail', value: true },
     { name: 'AREnableNewHomeFeed', value: false },
+    { name: 'AREnableNewHomeViewCardRailType', value: true },
+    { name: 'AREnableNewMyCollectionArtwork', value: true },
+    { name: 'AREnableNewNavigation', value: true },
     { name: 'AREnableNewOnboarding', value: true }, // new onboarding flow flag (August 2022)
     { name: 'AREnableNewOnboardingFlow', value: true },
     { name: 'AREnableNewRequestPriceEstimateLogic', value: true },
+    { name: 'AREnableNewSaveAndFollowOnArtworkCard', value: true },
     { name: 'AREnableNewSearch', value: true },
+    { name: 'AREnableNewSubmissionFlow', value: true },
+    { name: 'AREnableNewSWALandingPage', value: true },
     { name: 'AREnableNewTermsAndConditions', value: true },
     { name: 'AREnableNewWorksForYou', value: true },
+    { name: 'AREnableNewWorksForYouScreenFeed', value: true },
+    { name: 'AREnableNotFoundFailureView', value: true },
     { name: 'AREnableOnlyTargetSupplyConsignments', value: true },
-    { name: 'AREnableConversationPartnerOffers', value: true },
     { name: 'AREnablePageableArtworkScreens', value: false },
+    { name: 'AREnablePaymentFailureBanner', value: true },
     { name: 'AREnablePlaceholderLayoutAnimation', value: true },
+    { name: 'AREnablePriceControlForCreateAlertFlow', value: true },
+    { name: 'AREnablePriceEstimateRange', value: true },
+    { name: 'AREnablePriceRangeToast', value: true },
     { name: 'AREnableProgressiveOnboardingAlerts', value: true },
+    { name: 'AREnableProgressiveOnboardingPriceRangeHome', value: true },
+    { name: 'AREnableQuickLinksAnimation', value: false },
+    { name: 'AREnableQuickLinksAnimation2', value: true },
     { name: 'AREnableReactNativeWebView', value: true },
+    { name: 'AREnableRedesignedSettings', value: true },
+    { name: 'AREnableRedirectForVideoFeatureType', value: true },
+    { name: 'AREnableSaveAndContinueSubmission', value: true },
     { name: 'AREnableSavedSearchToggles', value: true },
-    { name: 'AREnableSignupLoginFusion', value: true },
+    { name: 'AREnableShareShowPartnerFeature', value: true },
+    {
+      name: 'AREnableShowOnlySubmittedMyCollectionArtworkFilter',
+      value: true,
+    },
+    { name: 'AREnableShowsForYouLocation', value: true },
     { name: 'AREnableShowsRail', value: true },
+    { name: 'AREnableSignupLoginFusion', value: true },
+    { name: 'AREnableSingleActivityPanelScreen', value: true },
     { name: 'AREnableSortFilterForArtworksPill', value: true },
     { name: 'AREnableSplitIOABTesting', value: true },
+    { name: 'AREnableStickyTabsLazyLoading', value: true },
+    { name: 'AREnableSubmitMyCollectionArtworkInSubmitFlow', value: false },
+    { name: 'AREnableSubmitMyCollectionArtworkInSubmitFlowNew', value: true },
+    { name: 'AREnableSWALandingPageMeetTheSpecialist', value: true },
+    { name: 'AREnableSWALandingPageTestimonials', value: false },
+    { name: 'AREnableTrendingSearchesInSearchModal', value: true },
     { name: 'AREnableTrove', value: true },
+    { name: 'AREnableViewPortPrefetching', value: true },
     { name: 'AREnableVisualProfileIconAndBio', value: true },
     { name: 'AREnableWebPImages', value: true },
     { name: 'ARGoogleAuth', value: true },
     { name: 'ARHomeAuctionResultsByFollowedArtists', value: true },
+    { name: 'ARImpressionsTrackingHomeRailViews', value: true },
     { name: 'ARMyCollectionLocalSortAndFilter', value: true },
+    { name: 'ARNewSellWithArtsyScreen', value: true },
     { name: 'AROptionsEnableSales', value: true },
-    { name: 'AROptionsInquiryCheckout', value: true }, // 2022-04-13, removed artsy/eigen#6607
     { name: 'AROptionsNewFairPage', value: true },
     { name: 'AROptionsNewShowPage', value: true },
     { name: 'ARReactNativeArtworkEnableAlways', value: false },
@@ -65,194 +164,95 @@
     { name: 'ARReactNativeArtworkEnableNonCommercial', value: true },
     { name: 'ARReactNativeArtworkEnableNSOInquiry', value: true },
     { name: 'ARReorderSWAArtworkSubmissionFlow', value: true },
+    { name: 'ARShowArtistsAlertsSet', value: true },
+    { name: 'ARShowBlurhashImagePlaceholder', value: true },
+    { name: 'ARShowConsignmentsInMyCollection', value: true },
+    { name: 'ARShowCreateAlertInArtistArtworksListFooter', value: true },
+    { name: 'ARShowDemandIndexHints', value: true },
     { name: 'ARShowLinkedAccounts', value: true },
+    { name: 'ARShowMyCollectionDemandIndexHints', value: true },
     { name: 'ARShowNetworkUnavailableModal', value: true },
+    { name: 'ARShowRequestPriceEstimateBanner', value: true },
+    { name: 'ARShowUpcomingAuctionResultsRails', value: false },
+    { name: 'ARSWAMakeAllDimensionsOptional', value: true },
+    { name: 'ARTesting', value: false },
+    { name: 'ARUseMetaphysicsCDN', value: true },
+    { name: 'ARUsePaletteImageComponent', value: true },
+    { name: 'ARUsePrincipalFieldErrorHandlerMiddleware', value: true },
     { name: 'ipad_vir', value: false },
     { name: 'iphone_vir', value: true },
-    { name: 'AREnableNewSWALandingPage', value: true },
-    { name: 'AREnableSWALandingPageMeetTheSpecialist', value: true },
-    { name: 'AREnableSWALandingPageTestimonials', value: false },
-    { name: 'AREnableNewAuctionsRailCard', value: true }, // 2026-12-08 removed artsy/eigen#14686
-    { name: 'AREnableStickyTabsLazyLoading', value: true },
-    { name: 'AREnableArtworksLists', value: true }, // 2024-08-26, removed artsy/eigen#10655
-    { name: 'AREnableLongPressOnArtworkCards', value: false }, // 2025-01-15, removed artsy/eigen#11398
-    { name: 'AREnablePriceControlForCreateAlertFlow', value: true },
-    { name: 'ARUsePrincipalFieldErrorHandlerMiddleware', value: true },
-    { name: 'AREnableCollectionsWithoutHeaderImage', value: true },
-    { name: 'ARTesting', value: false },
-    { name: 'AREnableArtworkRailRedesignImageAspectRatio', value: true },
-    { name: 'AREnableDynamicHomeView', value: true }, // aka Art Advisor Milestone 2
-    { name: 'AREnableNewSaveAndFollowOnArtworkCard', value: true },
-    { name: 'AREnableArtworkCardContextMenuIOS', value: true },
-    { name: 'AREnableHidingDislikedArtworks', value: true },
-    { name: 'AREnableArtworkCardContextMenuAndroid', value: true },
-    { name: 'AREnableLongPressContextMenuOnboarding', value: false },
-    { name: 'AREnableHomeViewQuickLinks', value: true },
-    { name: 'AREnableQuickLinksAnimation', value: false },
-    { name: 'AREnableQuickLinksAnimation2', value: true },
-    { name: 'AREnableRedesignedSettings', value: true },
-    { name: 'AREnableEnrichedMarkdown', value: true },
 
     // deprecated flags. REMOVE OR CHANGE WITH CARE.
-    { name: 'ARShowOnboardingPriceRangeScreen', value: true }, // 2026-09-08 removed artsy/eigen#14036
-    { name: 'AREnableExperienceBasedOnboarding', value: true }, // 2026-09-08 removed artsy/eigen#14036
-    { name: 'AREnableInfiniteDiscovery', value: true }, // 2025-04-24 removed artsy/eigen#11769
-    { name: 'AREnableNewCollectorSettings', value: true }, // 2024-09-12 removed artsy/eigen#10756
-    { name: 'ARUseNewErrorMiddleware', value: true }, //2023-11-16 removed artsy/eigen#9574
-    { name: 'AREnableSearchDiscoveryContentAndroid', value: true }, //2023-09-22 removed artsy/eigen#9320
-    { name: 'AREnableSearchDiscoveryContentIOS', value: true }, //2023-09-22 removed artsy/eigen#9320
-    { name: 'AREnableConversationalBuyNow', value: true }, //2023-09-22 removed artsy/eigen#9319
-    { name: 'AREnableOrderHistoryOption', value: true }, // 2023-09-21 removed artsy/eigen#9299
-    { name: 'AREnableQueriesPrefetching', value: true }, // 2023-09-21 removed artsy/eigen#9299
-    { name: 'AREnableCollectionsInOnboarding', value: true }, // 2023-09-21 removed artsy/eigen#9299
-    { name: 'ARShowArtQuizApp', value: true }, // 2023-09-21 removed artsy/eigen#9299
-    { name: 'AREnableNewOpaqueImageComponent', value: true }, // 2023-09-21 removed artsy/eigen#9299
-    { name: 'ARArtworkRedesingPhase2', value: true }, // 2023-02-21 removed artsy/eigen#8244
-    { name: 'AREnableLongPressArtworkCards', value: false }, // 2023-07-7 removed artsy/eigen#8966 make sure that 8.15.0 doesn't have active users
-    { name: 'AREnableArtworkContextMenu', value: false }, // 2023-06-16 removed artsy/eigen#8895 (before removing make sure that 8.14.0 doesn't have any active users)
-    { name: 'AREnableConsignmentInquiryFlow', value: false }, // 10-01-2023 renamed AREnableConsignmentInquiry
-    { name: 'AREnableActivity', value: true }, // 2022-12-12 removed artsy/eigen#7847
-    { name: 'AREnableNewImage', value: false }, // renamed to AREnableNewOpaqueImageComponent on 2022-11-15
-    { name: 'AREnableCascadingEndTimerLotPage', value: true }, // 2022-11-3 removed artsy/eigen#7579
+    { name: 'AROptionsNewInsightsPage', value: false }, // old flag
+    { name: 'AROptionsLotConditionReport', value: true }, // old flag
+    { name: 'AROptionsBidManagement', value: true }, // old flag
+    { name: 'AREnableViewingRooms', value: true }, // old flag
+    { name: 'AREnableNewPartnerView', value: true }, // old flag
+    { name: 'ARDisableReactNativeBidFlow', value: false }, // old flag
+    { name: 'AROptionsArtistSeries', value: true }, // 2021-02-21, removed: artsy/eigen#6171
+    { name: 'AROptionsNewFirstInquiry', value: true }, // 2021-03-14, removed: artsy/eigen#6419
+    { name: 'AROptionsNewArtistInsightsPage', value: true }, // 2021-05-17, removed: artsy/eigen#4753, deployed: 6.4.1
+    { name: 'AREnableSavedSearchV2', value: true }, // 2021-10-07, removed artsy/eigen#5590
+    { name: 'AREnableSavedSearchAndroid', value: false }, // 2021-10-07, removed artsy/eigen#5590
+    { name: 'AREnableSavedSearch', value: true }, // 2021-10-07, removed artsy/eigen#5590
+    { name: 'AREnableImprovedAlertsFlow', value: true }, // 2022-02-07, removed artsy/eigen#6976
+    { name: 'AROptionsNewSalePage', value: true }, // 2022-03-08, removed: artsy/eigen#6386
+    { name: 'AROptionsInquiryCheckout', value: true }, // 2022-04-13, removed artsy/eigen#6607
+    { name: 'AREnableAccordionNavigationOnSubmitArtwork', value: true }, // 2022-04-20, removed artsy/eigen#6643
+    { name: 'AREnableNewOpaqueImageView', value: false }, // renamed to AREnableNewImageComponent on 2022-08-23, safe to remove after this pr gets merged
+    { name: 'AREnableNewImageComponent', value: false }, // renamed to AREnableNewImage on 2022-10-06, safe to remove after this pr gets merged
     { name: 'AREnableCascadingEndTimerSalePageGrid', value: true }, // 2022-11-3 removed artsy/eigen#7579
     { name: 'AREnableCascadingEndTimerSalePageDetails', value: true }, // 2022-11-3 removed artsy/eigen#7579
+    { name: 'AREnableCascadingEndTimerLotPage', value: true }, // 2022-11-3 removed artsy/eigen#7579
     { name: 'AREnableCascadingEndTimerHomeSalesRail', value: true }, // 2022-11-3 removed artsy/eigen#7579
-    { name: 'AREnableNewImageComponent', value: false }, // renamed to AREnableNewImage on 2022-10-06, safe to remove after this pr gets merged
-    { name: 'AREnableNewOpaqueImageView', value: false }, // renamed to AREnableNewImageComponent on 2022-08-23, safe to remove after this pr gets merged
-    { name: 'AREnableAccordionNavigationOnSubmitArtwork', value: true }, // 2022-04-20, removed artsy/eigen#6643
-    { name: 'ARDisableReactNativeBidFlow', value: false }, // old flag
-    { name: 'AREnableImprovedAlertsFlow', value: true }, // 2022-02-07, removed artsy/eigen#6976
-    { name: 'AREnableNewPartnerView', value: true }, // old flag
-    { name: 'AREnableSavedSearch', value: true }, // 2021-10-07, removed artsy/eigen#5590
-    { name: 'AREnableSavedSearchAndroid', value: false }, // 2021-10-07, removed artsy/eigen#5590
-    { name: 'AREnableSavedSearchV2', value: true }, // 2021-10-07, removed artsy/eigen#5590
-    { name: 'AREnableViewingRooms', value: true }, // old flag
-    { name: 'AROptionsArtistSeries', value: true }, // 2021-02-21, removed: artsy/eigen#6171
-    { name: 'AROptionsBidManagement', value: true }, // old flag
-    { name: 'AROptionsLotConditionReport', value: true }, // old flag
-    { name: 'AROptionsNewArtistInsightsPage', value: true }, // 2021-05-17, removed: artsy/eigen#4753, deployed: 6.4.1
-    { name: 'AROptionsNewFirstInquiry', value: true }, // 2021-03-14, removed: artsy/eigen#6419
-    { name: 'AROptionsNewInsightsPage', value: false }, // old flag
-    { name: 'AROptionsNewSalePage', value: true }, // 2022-03-08, removed: artsy/eigen#6386
+    { name: 'AREnableNewImage', value: false }, // renamed to AREnableNewOpaqueImageComponent on 2022-11-15
+    { name: 'AREnableActivity', value: true }, // 2022-12-12 removed artsy/eigen#7847
+    { name: 'AREnableHomeScreenArtworkRecommendations', value: true }, // 2023-01-05 removed artsy/eigen#7926
+    { name: 'AREnableConsignmentInquiryFlow', value: false }, // 10-01-2023 renamed AREnableConsignmentInquiry
+    { name: 'ARArtworkRedesingPhase2', value: true }, // 2023-02-21 removed artsy/eigen#8244
+    { name: 'AREnableArtworkContextMenu', value: false }, // 2023-06-16 removed artsy/eigen#8895 (before removing make sure that 8.14.0 doesn't have any active users)
+    { name: 'AREnableLongPressArtworkCards', value: false }, // 2023-07-7 removed artsy/eigen#8966 make sure that 8.15.0 doesn't have active users
+    { name: 'ARShowArtQuizApp', value: true }, // 2023-09-21 removed artsy/eigen#9299
+    { name: 'AREnableQueriesPrefetching', value: true }, // 2023-09-21 removed artsy/eigen#9299
+    { name: 'AREnableOrderHistoryOption', value: true }, // 2023-09-21 removed artsy/eigen#9299
+    { name: 'AREnableNewOpaqueImageComponent', value: true }, // 2023-09-21 removed artsy/eigen#9299
+    { name: 'AREnableCollectionsInOnboarding', value: true }, // 2023-09-21 removed artsy/eigen#9299
+    { name: 'AREnableSearchDiscoveryContentIOS', value: true }, //2023-09-22 removed artsy/eigen#9320
+    { name: 'AREnableSearchDiscoveryContentAndroid', value: true }, //2023-09-22 removed artsy/eigen#9320
+    { name: 'AREnableConversationalBuyNow', value: true }, //2023-09-22 removed artsy/eigen#9319
     { name: 'AROptionsPriceTransparency', value: true }, // 2023-10-20, removed artsy/eigen#9464
-    { name: 'ARShowConsignmentsInMyCollection', value: true },
-    { name: 'AREnableNewMyCollectionArtwork', value: true },
-    { name: 'AREnableConsignmentInquiry', value: true }, // 2023-10-20, removed artsy/eigen#9464
-    {
-      name: 'AREnableShowOnlySubmittedMyCollectionArtworkFilter',
-      value: true,
-    },
-    { name: 'ARShowRequestPriceEstimateBanner', value: true },
-    { name: 'ARShowDemandIndexHints', value: true },
-    { name: 'ARShowMyCollectionDemandIndexHints', value: true },
-    { name: 'AREnablePriceEstimateRange', value: true },
-    { name: 'AREnableMyCollectionComparableWorks', value: true },
-    { name: 'AREnableAuctionShareButton', value: true },
-    { name: 'AREnableNotFoundFailureView', value: true },
-    { name: 'AREnableMyCollectionSearchBar', value: true },
-    { name: 'AREnableMyCollectionInsightsMedianPrice', value: true },
-    { name: 'AREnableMyCollectionInsightsPhase1Part3', value: true },
-    { name: 'AREnableMyCollectionInsightsPhase1Part4', value: true },
-    { name: 'ARCustomRecentlySoldOnArtsy', value: true },
-    { name: 'ARNewSellWithArtsyScreen', value: true },
-    { name: 'AREnableMyCollectionHFOnboarding', value: true },
-    { name: 'AREnableArtworksFromNonArtsyArtists', value: true },
-    { name: 'AREnableArtworkGridSaveIcon', value: true },
-    { name: 'AREnableLargeArtworkRailSaveIcon', value: true },
-    { name: 'ARShowUpcomingAuctionResultsRails', value: false },
-    { name: 'AREnableAndroidImagesGallery', value: true },
-    { name: 'AREnableCuratorsPickRail', value: true }, // 2024-08-26, removed artsy/eigen#10655
-    { name: 'AREnableBrowseMoreArtworksCard', value: true },
-    { name: 'AREnableNewCollectionsRail', value: true },
-    { name: 'ARImpressionsTrackingHomeRailViews', value: true },
-    { name: 'AREnableMyCollectionNotesField', value: true },
-    { name: 'AREnableSkeletonAnimation', value: true }, // 2024-08-26, removed artsy/eigen#10655
-    { name: 'ARImpressionsTrackingHomeItemViews', value: true }, // 2026-12-08 removed artsy/eigen#14685
-    { name: 'AREnableDoMoreOnArtsyRail', value: false }, // 2024-08-26, removed artsy/eigen#10655
-    { name: 'AREnableMeetYourNewAdvisorRail', value: true },
-    { name: 'AREnableShowsForYouLocation', value: true },
     { name: 'AREnableInstantViewInRoom', value: true }, // 2023-10-20, removed artsy/eigen#9469
-    { name: 'AREnableGalleriesForYou', value: true },
-    { name: 'AREnableAdditionalSiftAndroidTracking', value: true },
-    { name: 'AREnableArtworkLists', value: false },
-    { name: 'AREnableMyCollectionCollectedArtists', value: true }, // 2024-08-26, removed artsy/eigen#10653
+    { name: 'AREnableConsignmentInquiry', value: true }, // 2023-10-20, removed artsy/eigen#9464
+    { name: 'ARUseNewErrorMiddleware', value: true }, //2023-11-16 removed artsy/eigen#9574
     { name: 'ARShowCollectedArtistOnboarding', value: false }, // 2023-12-19, disabled pending removal; 2024-08-26, removed artsy/eigen#10653
-    { name: 'AREnableFallbackToGeneratedAlertNames', value: true },
-    { name: 'ARShowCreateAlertInArtistArtworksListFooter', value: true },
-    { name: 'AREnableLatestActivityRail', value: true },
-    { name: 'AREnableAuctionHeaderAlertCTA', value: true },
-    { name: 'ARShowArtistsAlertsSet', value: true },
-    { name: 'AREnableSingleActivityPanelScreen', value: true },
-    { name: 'AREnableAlertDetailsInput', value: true },
-    { name: 'AREnableAlertsFilters', value: true },
-    { name: 'AREnableAlertsSuggestedFilters', value: true },
-    { name: 'AREnablePartnerOffersNotificationSwitch', value: true }, // 2026-12-15 removed artsy/eigen#14750
-    { name: 'AREnableArtistSeriesFilter', value: true },
-    { name: 'AREnableNewWorksForYouScreenFeed', value: true },
-    { name: 'AREnablePartnerOffer', value: true }, // 2026-12-15 removed artsy/eigen#14751
-    { name: 'AREnableExpiredPartnerOffers', value: true },
-    { name: 'AREnableArtistSeriesSuggestions', value: true },
-    { name: 'AREnableAlertsFiltersArtistSeriesFiltering', value: true },
-    { name: 'AREnableArtworksFeedView', value: true },
-    { name: 'AREnableNewActivityPanelManagement', value: true },
-    { name: 'AREnableAlertsFiltersSizeFiltering', value: true },
-    { name: 'ARUsePaletteImageComponent', value: true },
-    { name: 'ARShowBlurhashImagePlaceholder', value: true },
-    { name: 'AREnableArtworkListOfferability', value: true },
-    { name: 'AREnableAlertBottomSheet', value: true },
-    { name: 'AREnablePartnerOfferOnArtworkScreen', value: true }, // 2024-12-30, removed artsy/eigen#11329
-    { name: 'AREnableMyCollectionInterestedInSellingTooltip', value: true },
-    { name: 'ARSWAMakeAllDimensionsOptional', value: true },
-    { name: 'AREnableNewSubmissionFlow', value: true },
-    { name: 'AREnableLongPressOnNewForYouRail', value: true }, // 2025-01-15, removed artsy/eigen#11398
-    { name: 'AREnableSaveAndContinueSubmission', value: true },
-    { name: 'AREnableSubmitMyCollectionArtworkInSubmitFlow', value: false },
-    { name: 'AREnableSubmitMyCollectionArtworkInSubmitFlowNew', value: true },
+    { name: 'AREnableSkeletonAnimation', value: true }, // 2024-08-26, removed artsy/eigen#10655
+    { name: 'AREnableMyCollectionCollectedArtists', value: true }, // 2024-08-26, removed artsy/eigen#10653
+    { name: 'AREnableDoMoreOnArtsyRail', value: false }, // 2024-08-26, removed artsy/eigen#10655
+    { name: 'AREnableCuratorsPickRail', value: true }, // 2024-08-26, removed artsy/eigen#10655
     { name: 'AREnableCollectorProfilePrompts', value: true }, // 2024-08-26, removed artsy/eigen#11038
+    { name: 'AREnableArtworksLists', value: true }, // 2024-08-26, removed artsy/eigen#10655
+    { name: 'AREnableNewCollectorSettings', value: true }, // 2024-09-12 removed artsy/eigen#10756
     { name: 'AREnablePartnerOfferSignals', value: true }, // 2024-10-22, removed artsy/eigen#10992
-    { name: 'AREnableAuctionImprovementsSignals', value: true },
-    { name: 'AREnableSubmitArtworkTier2Information', value: true }, // 2024-12-04, removed artsy/eigen#11244
     { name: 'AREnableCuratorsPicksAndInterestSignals', value: true }, // 2024-10-23, removed artsy/eigen#11004
-    { name: 'ARUseMetaphysicsCDN', value: true },
-    { name: 'AREnableCacheableDirective', value: false },
-    { name: 'AREnablePaymentFailureBanner', value: true },
+    { name: 'AREnableArticleSlideShow', value: true }, // 2024-10-30 removed artsy/eigen#11037
     { name: 'AREnableHomeViewTasksSection', value: true }, // 2024-11-26, removed artsy/eigen#11197
-    { name: 'AREnableNewNavigation', value: true },
+    { name: 'AREnableSubmitArtworkTier2Information', value: true }, // 2024-12-04, removed artsy/eigen#11244
+    { name: 'AREnablePartnerOfferOnArtworkScreen', value: true }, // 2024-12-30, removed artsy/eigen#11329
     { name: 'AREnableNewSearchModal', value: true }, // 2025-01-08, removed artsy/eigen#11347
-    { name: 'AREnableAvailabilityFilter', value: true },
-    { name: 'AREnableViewPortPrefetching', value: true },
-    { name: 'AREnableFramedFilter', value: true },
-    { name: 'AREnableFavoritesTab', value: true },
-    { name: 'AREnableFollowShowsAndFairs', value: false },
-    { name: 'ARDarkModeSupport', value: true },
-    { name: 'ARDarkModeOnboarding', value: true },
-    { name: 'AREnableNewOrderDetails', value: true }, // 2025-08-18,  removed artsy/eigen#12634
+    { name: 'AREnableLongPressOnNewForYouRail', value: true }, // 2025-01-15, removed artsy/eigen#11398
+    { name: 'AREnableLongPressOnArtworkCards', value: false }, // 2025-01-15, removed artsy/eigen#11398
+    { name: 'AREnableMarketingCollectionsCategories', value: true }, // 2025-03-25 removed artsy/eigen#11769
+    { name: 'AREnableInfiniteDiscovery', value: true }, // 2025-04-24 removed artsy/eigen#11769
     { name: 'AREnableBlueActivityDots', value: true }, // 2025-07-17, removed artsy/eigen/pull/12493
-    { name: 'AREnableProgressiveOnboardingPriceRangeHome', value: true },
-    { name: 'AREnablePriceRangeToast', value: true },
-    { name: 'AREnableArtworkSaveIconAnimation', value: true },
-    { name: 'AREnableNewHomeViewCardRailType', value: true },
-    { name: 'AREnableRedirectForVideoFeatureType', value: true },
-    { name: 'AREnableAuctionsHubOnHomeView', value: false },
-    { name: 'AREnableFeatureVideoPhase2Type', value: true },
-    { name: 'AREnableExpandedCityGuide', value: true },
-    { name: 'AREnableArtworksConnectionForAuction2', value: true }, // 2026-06-17, removed: artsy/eigen#13661
+    { name: 'AREnableNewOrderDetails', value: true }, // 2025-08-18,  removed artsy/eigen#12634
     { name: 'AREnableArtworksFramedSize', value: true }, // 2026-05-12, removed: artsy/eigen#13542
-    { name: 'AREnableConversationsRealtime', value: true },
-    { name: 'AREnableTrendingSearchesInSearchModal', value: true },
-    { name: 'AREnableArtsyLens', value: true },
-    { name: 'AREnableArtAssistant', value: true },
-    { name: 'AREnableArtAssistantImageSearch', value: true },
-    { name: 'AREnableCityGuideArticlesForYou', value: true },
-    { name: 'AREnableCityGuideItineraries', value: true },
-    { name: 'AREnableCityGuideEditorialContent', value: true },
-    { name: 'AREnableCityGuideShowsForYou', value: true },
-    { name: 'AREnableShareShowPartnerFeature', value: true },
-    { name: 'AREnableArtAssistantVoiceInput', value: true },
-    { name: 'AREnableHomeViewCityGuidesRail', value: true },
-    { name: 'ARDefaultToLastSavedList', value: true },
-    { name: 'AREnableArtistStory', value: true },
-    { name: 'AREnableCityGuideShowsSearch', value: true },
+    { name: 'AREnableArtworksConnectionForAuction2', value: true }, // 2026-06-17, removed: artsy/eigen#13661
+    { name: 'ARShowOnboardingPriceRangeScreen', value: true }, // 2026-09-08 removed artsy/eigen#14036
+    { name: 'AREnableExperienceBasedOnboarding', value: true }, // 2026-09-08 removed artsy/eigen#14036
+    { name: 'ARImpressionsTrackingHomeItemViews', value: true }, // 2026-12-08 removed artsy/eigen#14685
+    { name: 'AREnableNewAuctionsRailCard', value: true }, // 2026-12-08 removed artsy/eigen#14686
+    { name: 'AREnablePartnerOffersNotificationSwitch', value: true }, // 2026-12-15 removed artsy/eigen#14750
+    { name: 'AREnablePartnerOffer', value: true }, // 2026-12-15 removed artsy/eigen#14751
   ],
   messages: [
     { name: 'LiveAuctionsCurrentWebSocketVersion', content: '3' },
