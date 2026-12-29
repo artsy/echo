@@ -21,7 +21,7 @@
     { name: 'AREnableCityGuideItineraries', value: true },
     { name: 'AREnableCityGuideShowsForYou', value: true },
     { name: 'AREnableCityGuideShowsSearch', value: true },
-    { name: 'AREnableCollectionsWithoutHeaderImage', value: true },
+    { name: 'AREnableCollectionsWithoutHeaderImage', value: true }, // 2026-12-29 removed artsy/eigen#14813
     { name: 'AREnableConversationPartnerOffers', value: true },
     { name: 'AREnableConversationsRealtime', value: true },
     { name: 'AREnabledDiscoverDailyNegativeSignals', value: true },
