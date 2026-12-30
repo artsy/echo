@@ -13,7 +13,7 @@
     { name: 'AREnableArtAssistantVoiceInput', value: true },
     { name: 'AREnableArtistStory', value: true },
     { name: 'AREnableArtsyLens', value: true },
-    { name: 'AREnableArtworkListOfferability', value: true },
+    { name: 'AREnableArtworkListOfferability', value: true }, // 2026-12-29 removed artsy/eigen#14814
     { name: 'AREnableAuctionHeaderAlertCTA', value: true },
     { name: 'AREnableBuyNowFlow', value: true },
     { name: 'AREnableCityGuideArticlesForYou', value: true },
