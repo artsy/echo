@@ -52,6 +52,7 @@
     { name: 'ARReactNativeArtworkEnableNonCommercial', value: true },
     { name: 'ARReactNativeArtworkEnableNSOInquiry', value: true },
     { name: 'ARShowCreateAlertInArtistArtworksListFooter', value: true },
+    { name: 'AREnableImprovedVIRViewInRoom', value: false },
     { name: 'ARTesting', value: false },
     { name: 'ipad_vir', value: false },
     { name: 'iphone_vir', value: true },
